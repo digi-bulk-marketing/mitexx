@@ -1,9 +1,14 @@
 # mitexx
 
-- Rebranding ID: 68398331c58a2dddbb71e65f
-- User ID: 68398321c58a2dddbb71d79a
-- App name: mitexx
-- Product name: Button Sender
+mitexx by mitexx.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/f68a037e-52f9-407b-a1ba-73d36bbe8084.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/f68a037e-52f9-407b-a1ba-73d36bbe8084.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/mitexx/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **mitexx** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/mitexx/releases/latest) and reinstall.
